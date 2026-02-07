@@ -1,0 +1,53 @@
+html {
+    margin: 0 10%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* MAIN CONTENT */
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+/* COLORS CONTAINER */
+
+.container {
+    border: 3px solid black;
+    padding-left: 2%;
+    padding-bottom: 2%;
+}
+
+.colorscontainer {
+    display: flex;
+}
+
+.color-panel {
+    display: inline-block;
+    text-align: center;
+    width: 32%;
+    margin: 20px auto;
+    min-height: 100px;
+}
+.color-black {
+    background-color: black;
+    color: white;    
+}
+
+.color-lightgray {
+    background-color: lightgray;
+    color: rgb(0, 0, 0);
+}
+
+.color-beige {
+    background-color: beige;
+}
+
+.color-label,
+    .color-hex {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
